@@ -1,0 +1,24 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.env.*/
+
+# IDE
+.vscode/
+.vs/
+
+# Pygame assets (optional)
+*.png
+*.jpg
+*.wav
+*.ogg
